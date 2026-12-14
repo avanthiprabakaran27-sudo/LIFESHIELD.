@@ -1,0 +1,1303 @@
+/* =========================================
+   LIFESHIELD - EMERGENCY THEME
+   ========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #090909;
+    color: #f5f5f5;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   NAVBAR
+   ========================================= */
+
+.navbar {
+    width: 100%;
+    padding: 20px 7%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: rgba(11, 11, 11, 0.95);
+
+    border-bottom: 1px solid #262626;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    backdrop-filter: blur(12px);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+.logo span {
+    margin-left: 5px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+nav a {
+    color: #a3a3a3;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff4d4d;
+}
+
+.login-btn {
+    border: 1px solid #404040;
+    background: #151515;
+    color: #ffffff;
+
+    padding: 10px 20px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    border-color: #ff3b30;
+    color: #ff5c5c;
+}
+
+
+/* =========================================
+   HERO
+   ========================================= */
+
+.hero {
+    min-height: 680px;
+
+    padding: 90px 7%;
+
+    display: grid;
+
+    grid-template-columns: 1.1fr 0.9fr;
+
+    gap: 70px;
+
+    align-items: center;
+
+    background:
+        radial-gradient(
+            circle at 85% 30%,
+            rgba(180, 0, 0, 0.14),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 10% 80%,
+            rgba(255, 60, 48, 0.04),
+            transparent 30%
+        ),
+        #090909;
+}
+
+
+/* =========================================
+   STATUS
+   ========================================= */
+
+.status {
+    display: inline-flex;
+
+    align-items: center;
+    gap: 7px;
+
+    padding: 7px 14px;
+
+    border-radius: 30px;
+
+    background: #171717;
+
+    border: 1px solid #303030;
+
+    color: #ffb020;
+
+    font-size: 13px;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================================
+   HERO TEXT
+   ========================================= */
+
+.hero h1 {
+    font-size: clamp(45px, 6vw, 76px);
+
+    line-height: 1.08;
+
+    margin-bottom: 25px;
+
+    letter-spacing: -1.5px;
+
+    word-spacing: 8px;
+}
+
+.hero h1 span {
+    display: block;
+
+    color: #ff3b30;
+}
+
+.hero-content > p {
+    color: #a3a3a3;
+
+    font-size: 18px;
+
+    max-width: 650px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   HERO BUTTONS
+   ========================================= */
+
+.hero-buttons {
+    display: flex;
+
+    gap: 15px;
+
+    margin-top: 35px;
+}
+
+
+/* =========================================
+   SOS BUTTON
+   ========================================= */
+
+.sos-button {
+    background: #d91e18;
+
+    color: white;
+
+    border: none;
+
+    padding: 16px 25px;
+
+    border-radius: 10px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    font-size: 15px;
+
+    box-shadow:
+        0 0 25px rgba(220, 38, 38, 0.18);
+
+    transition: 0.3s;
+}
+
+.sos-button:hover {
+    background: #ff2e2e;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 0 35px rgba(255, 59, 48, 0.35);
+}
+
+
+/* =========================================
+   SECONDARY BUTTON
+   ========================================= */
+
+.secondary-button {
+    background: #151515;
+
+    color: white;
+
+    border: 1px solid #3a3a3a;
+
+    padding: 16px 25px;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.secondary-button:hover {
+    border-color: #ff4d4d;
+
+    color: #ff6b6b;
+
+    background: #1a1111;
+}
+
+
+/* =========================================
+   SMALL TEXT
+   ========================================= */
+
+.small-text {
+    margin-top: 18px;
+
+    font-size: 12px !important;
+
+    color: #737373 !important;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================
+   EMERGENCY CARD
+   ========================================= */
+
+.emergency-card {
+    background:
+        linear-gradient(
+            145deg,
+            #141414,
+            #0f0f0f
+        );
+
+    border: 1px solid #303030;
+
+    border-radius: 20px;
+
+    padding: 30px;
+
+    box-shadow:
+        0 20px 70px rgba(0, 0, 0, 0.55);
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+
+/* =========================================
+   SUBTLE EMERGENCY GLOW
+   ========================================= */
+
+.emergency-card::before {
+    content: "";
+
+    position: absolute;
+
+    width: 240px;
+    height: 240px;
+
+    background: rgba(220, 38, 38, 0.08);
+
+    border-radius: 50%;
+
+    top: -110px;
+    right: -110px;
+
+    filter: blur(25px);
+
+    pointer-events: none;
+}
+
+
+/* =========================================
+   CARD HEADER
+   ========================================= */
+
+.card-header {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 25px;
+
+    font-weight: bold;
+}
+
+.live {
+    color: #4ade80;
+
+    font-size: 12px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 5px;
+}
+
+
+/* =========================================
+   LARGE SOS
+   ========================================= */
+
+.sos-main {
+    display: flex;
+
+    justify-content: center;
+
+    margin: 10px 0 22px;
+}
+
+.sos-large {
+    width: 155px;
+    height: 155px;
+
+    border-radius: 50%;
+
+    border: 8px solid #3a1111;
+
+    background:
+        radial-gradient(
+            circle,
+            #ff3b30 0%,
+            #d91e18 60%,
+            #a3130f 100%
+        );
+
+    color: white;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 0 0 10px rgba(220, 38, 38, 0.08),
+        0 0 45px rgba(220, 38, 38, 0.25);
+
+    transition: 0.3s;
+}
+
+.sos-large:hover {
+    transform: scale(1.05);
+
+    box-shadow:
+        0 0 0 14px rgba(220, 38, 38, 0.08),
+        0 0 60px rgba(255, 59, 48, 0.4);
+}
+
+.sos-large:active {
+    transform: scale(0.97);
+}
+
+.sos-large span {
+    font-size: 32px;
+}
+
+.sos-large strong {
+    font-size: 24px;
+
+    letter-spacing: 2px;
+}
+
+.sos-large small {
+    font-size: 9px;
+
+    margin-top: 2px;
+
+    opacity: 0.9;
+}
+
+
+/* =========================================
+   DIVIDER
+   ========================================= */
+
+.divider {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin: 20px 0;
+
+    color: #666666;
+
+    font-size: 11px;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+
+    height: 1px;
+
+    flex: 1;
+
+    background: #2b2b2b;
+}
+
+
+/* =========================================
+   VOICE BUTTON
+   ========================================= */
+
+.voice-button {
+    width: 100%;
+
+    padding: 15px;
+
+    border-radius: 10px;
+
+    border: 1px solid #4a4a4a;
+
+    background: #181818;
+
+    color: white;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.voice-button:hover {
+    border-color: #ff4d4d;
+
+    background: #1d1212;
+
+    transform: translateY(-1px);
+}
+
+.voice-button:active {
+    transform: scale(0.99);
+}
+
+.voice-status {
+    text-align: center;
+
+    color: #737373;
+
+    font-size: 12px;
+
+    margin-top: 8px;
+
+    min-height: 18px;
+}
+
+
+/* =========================================
+   QUICK EMERGENCY
+   ========================================= */
+
+.quick-title {
+    margin-top: 24px;
+
+    margin-bottom: 13px;
+
+    color: #d4d4d4;
+
+    font-size: 13px;
+
+    font-weight: bold;
+}
+
+.quick-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 12px;
+}
+
+.quick-btn {
+    min-height: 78px;
+
+    border-radius: 12px;
+
+    border: 1px solid #2d2d2d;
+
+    background: #171717;
+
+    color: white;
+
+    cursor: pointer;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 7px;
+
+    padding: 10px;
+
+    transition: 0.25s;
+}
+
+.quick-btn:hover {
+    border-color: #ff4d4d;
+
+    background: #1c1111;
+
+    transform: translateY(-2px);
+}
+
+.quick-btn:active {
+    transform: scale(0.97);
+}
+
+.quick-btn.selected {
+    border-color: #ff3b30;
+
+    background: #291010;
+
+    box-shadow:
+        0 0 15px rgba(255, 59, 48, 0.12);
+}
+
+.quick-btn span {
+    font-size: 12px;
+
+    color: #d4d4d4;
+}
+
+
+/* =========================================
+   LOCATION
+   ========================================= */
+
+.location-box {
+    margin-top: 18px;
+
+    padding: 15px;
+
+    background: #171717;
+
+    border: 1px solid #292929;
+
+    border-radius: 10px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+.location-box > span {
+    font-size: 22px;
+}
+
+.location-box div {
+    flex: 1;
+}
+
+.location-box strong {
+    font-size: 13px;
+}
+
+.location-box p {
+    color: #737373;
+
+    font-size: 12px;
+
+    margin-top: 2px;
+}
+
+#locationButton {
+    background: transparent;
+
+    border: 1px solid #454545;
+
+    color: #ffb020;
+
+    padding: 8px 13px;
+
+    border-radius: 7px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+#locationButton:hover {
+    border-color: #ffb020;
+
+    background: #211a0c;
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================
+   MANUAL BUTTON
+   ========================================= */
+
+.manual-button {
+    width: 100%;
+
+    margin-top: 12px;
+
+    padding: 11px;
+
+    border: none;
+
+    background: transparent;
+
+    color: #737373;
+
+    cursor: pointer;
+
+    font-size: 12px;
+
+    transition: 0.3s;
+}
+
+.manual-button:hover {
+    color: #ff5c5c;
+}
+
+
+/* =========================================
+   SERVICES
+   ========================================= */
+
+.services-section,
+.how-section {
+    padding: 100px 7%;
+
+    border-top: 1px solid #242424;
+
+    background: #0c0c0c;
+}
+
+.section-title {
+    text-align: center;
+
+    margin-bottom: 50px;
+}
+
+.section-title > span {
+    color: #ff4d4d;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+}
+
+.section-title h2 {
+    font-size: 38px;
+
+    margin: 10px 0;
+}
+
+.section-title p {
+    color: #737373;
+}
+
+
+/* =========================================
+   SERVICE GRID
+   ========================================= */
+
+.service-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+.service-card {
+    padding: 28px;
+
+    border: 1px solid #292929;
+
+    background: #131313;
+
+    border-radius: 14px;
+
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    border-color: #ff3b30;
+
+    transform: translateY(-4px);
+
+    background: #171111;
+
+    box-shadow:
+        0 12px 35px rgba(0, 0, 0, 0.3);
+}
+
+.service-icon {
+    font-size: 35px;
+
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #737373;
+
+    font-size: 14px;
+}
+
+
+/* =========================================
+   STEPS
+   ========================================= */
+
+.steps {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 25px;
+}
+
+.step {
+    padding: 25px;
+
+    border-left: 2px solid #d91e18;
+
+    background: #111111;
+
+    border-radius: 0 10px 10px 0;
+
+    transition: 0.3s;
+}
+
+.step:hover {
+    background: #151010;
+
+    transform: translateY(-3px);
+}
+
+.step > div {
+    color: #ff4d4d;
+
+    font-size: 13px;
+
+    margin-bottom: 15px;
+
+    font-weight: bold;
+}
+
+.step p {
+    color: #737373;
+
+    font-size: 14px;
+}
+
+
+/* =========================================
+   FOOTER
+   ========================================= */
+
+footer {
+    padding: 35px 7%;
+
+    border-top: 1px solid #242424;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    background: #080808;
+
+    color: #737373;
+
+    font-size: 13px;
+}
+
+
+/* =========================================
+   FOCUS / ACCESSIBILITY
+   ========================================= */
+
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid #ff4d4d;
+
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLET
+   ========================================= */
+
+@media (max-width: 900px) {
+
+    nav a {
+        display: none;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+
+        padding-top: 60px;
+
+        gap: 45px;
+    }
+
+    .service-grid,
+    .steps {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .emergency-card {
+        max-width: 700px;
+
+        width: 100%;
+
+        margin: auto;
+    }
+}
+
+
+/* =========================================
+   RESPONSIVE - MOBILE
+   ========================================= */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 16px 5%;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .hero {
+        padding: 55px 5% 70px;
+
+        gap: 35px;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+
+        letter-spacing: -1px;
+
+        word-spacing: 4px;
+    }
+
+    .hero-content > p {
+        font-size: 16px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+
+        gap: 10px;
+    }
+
+    .sos-button,
+    .secondary-button {
+        width: 100%;
+    }
+
+    .emergency-card {
+        padding: 22px;
+
+        border-radius: 16px;
+    }
+
+    .sos-large {
+        width: 145px;
+
+        height: 145px;
+    }
+
+    .quick-grid {
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 10px;
+    }
+
+    .quick-btn {
+        min-height: 76px;
+    }
+
+    .location-box {
+        align-items: flex-start;
+
+        flex-wrap: wrap;
+    }
+
+    #locationButton {
+        margin-left: auto;
+    }
+
+    .services-section,
+    .how-section {
+        padding: 70px 5%;
+    }
+
+    .section-title h2 {
+        font-size: 30px;
+    }
+
+    .service-grid,
+    .steps {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        flex-direction: column;
+
+        gap: 10px;
+
+        padding: 30px 5%;
+    }
+}
+
+
+/* =========================================
+   EXTRA SMALL DEVICES
+   ========================================= */
+
+@media (max-width: 380px) {
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .emergency-card {
+        padding: 18px;
+    }
+
+    .sos-large {
+        width: 135px;
+
+        height: 135px;
+    }
+
+    .quick-btn {
+        min-height: 72px;
+
+        font-size: 12px;
+    }
+}
+/* =========================================
+   AUTH MODAL
+========================================= */
+
+.auth-modal {
+    position: fixed;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.78);
+
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    z-index: 9999;
+
+    backdrop-filter: blur(8px);
+}
+
+
+/* SHOW MODAL */
+
+.auth-modal.active {
+    display: flex;
+}
+
+
+/* AUTH BOX */
+
+.auth-box {
+    width: 100%;
+    max-width: 430px;
+
+    background: #141414;
+
+    border: 1px solid #333333;
+
+    border-radius: 18px;
+
+    padding: 32px;
+
+    position: relative;
+
+    box-shadow:
+        0 25px 80px rgba(0, 0, 0, 0.65);
+
+    animation: authPopup 0.25s ease;
+}
+
+
+/* POPUP ANIMATION */
+
+@keyframes authPopup {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+
+}
+
+
+/* CLOSE BUTTON */
+
+.auth-close {
+    position: absolute;
+
+    top: 14px;
+    right: 14px;
+
+    width: 34px;
+    height: 34px;
+
+    border-radius: 50%;
+
+    border: 1px solid #333;
+
+    background: #1d1d1d;
+
+    color: #aaa;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+    transition: 0.2s;
+}
+
+.auth-close:hover {
+    color: white;
+
+    border-color: #ff3b30;
+
+    background: #251010;
+}
+
+
+/* AUTH HEADER */
+
+.auth-header {
+    text-align: center;
+
+    margin-bottom: 25px;
+}
+
+.auth-icon {
+    font-size: 38px;
+
+    margin-bottom: 10px;
+}
+
+.auth-header h2 {
+    font-size: 24px;
+
+    margin-bottom: 7px;
+
+    color: white;
+}
+
+.auth-header p {
+    color: #777;
+
+    font-size: 13px;
+}
+
+
+/* FORM */
+
+#loginForm,
+#registerForm {
+    width: 100%;
+}
+
+
+/* LABEL */
+
+#loginForm label,
+#registerForm label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    margin-top: 14px;
+
+    color: #d4d4d4;
+
+    font-size: 13px;
+
+    font-weight: bold;
+}
+
+
+/* INPUT */
+
+#loginForm input,
+#registerForm input {
+    width: 100%;
+
+    padding: 13px 14px;
+
+    border-radius: 9px;
+
+    border: 1px solid #353535;
+
+    background: #0d0d0d;
+
+    color: white;
+
+    outline: none;
+
+    font-size: 14px;
+
+    transition: 0.2s;
+}
+
+#loginForm input:focus,
+#registerForm input:focus {
+    border-color: #ff3b30;
+
+    box-shadow:
+        0 0 0 3px rgba(255, 59, 48, 0.08);
+}
+
+
+/* SUBMIT BUTTON */
+
+.auth-submit {
+    width: 100%;
+
+    margin-top: 22px;
+
+    padding: 13px;
+
+    border: none;
+
+    border-radius: 9px;
+
+    background: #d91e18;
+
+    color: white;
+
+    font-weight: bold;
+
+    font-size: 14px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.auth-submit:hover {
+    background: #ff3b30;
+
+    transform: translateY(-1px);
+}
+
+
+/* SWITCH BUTTON */
+
+#showLogin,
+#showRegister {
+    width: 100%;
+
+    margin-top: 12px;
+
+    padding: 10px;
+
+    border: none;
+
+    background: transparent;
+
+    color: #ff5c5c;
+
+    cursor: pointer;
+
+    font-size: 13px;
+}
+
+#showLogin:hover,
+#showRegister:hover {
+    color: #ff8080;
+
+    text-decoration: underline;
+}
+
+
+/* MESSAGE */
+
+.auth-message {
+    min-height: 20px;
+
+    margin-top: 15px;
+
+    text-align: center;
+
+    color: #ffb020;
+
+    font-size: 13px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .auth-box {
+        padding: 25px 20px;
+
+        border-radius: 15px;
+    }
+
+    .auth-header h2 {
+        font-size: 21px;
+    }
+
+}

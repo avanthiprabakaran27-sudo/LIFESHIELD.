@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LifeShield | Emergency Assistance</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <div class="logo">
+            🛡️ <span>LifeShield</span>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#how">How It Works</a>
+
+            <button id="loginNavButton" class="login-btn" type="button">
+                Login
+            </button>
+        </nav>
+
+    </header>
+
+
+    <!-- HERO -->
+    <main id="home">
+
+        <section class="hero">
+
+            <!-- LEFT SIDE -->
+            <div class="hero-content">
+
+                <div class="status">
+                    🟢 Emergency assistance platform
+                </div>
+
+                <h1>
+                    Help when you
+                    <span>need it most.</span>
+                </h1>
+
+                <p>
+                    LifeShield connects you with nearby emergency
+                    services and trusted responders when every second matters.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <button id="sosButton" class="sos-button" type="button">
+                        🆘 SOS EMERGENCY
+                    </button>
+
+                    <button id="describeButton" class="secondary-button" type="button">
+                        🎙️ Speak Emergency
+                    </button>
+
+                </div>
+
+                <p class="small-text">
+                    For life-threatening situations, contact your local
+                    emergency service immediately.
+                </p>
+
+            </div>
+
+
+            <!-- RIGHT SIDE - EMERGENCY CARD -->
+            <div class="emergency-card">
+
+                <div class="card-header">
+
+                    <span>
+                        🚨 Emergency Assistance
+                    </span>
+
+                    <span class="live">
+                        ● READY
+                    </span>
+
+                </div>
+
+
+                <!-- BIG SOS -->
+                <div class="sos-main">
+
+                    <button id="sosMainButton" class="sos-large" type="button">
+
+                        <span>🆘</span>
+
+                        <strong>
+                            SOS
+                        </strong>
+
+                        <small>
+                            GET HELP NOW
+                        </small>
+
+                    </button>
+
+                </div>
+
+
+                <!-- OR -->
+                <div class="divider">
+                    <span>OR</span>
+                </div>
+
+
+                <!-- VOICE -->
+                <button id="voiceButton" class="voice-button" type="button">
+                    🎙️ Speak Your Emergency
+                </button>
+
+                <p id="voiceStatus" class="voice-status">
+                    Tap and speak — no typing required
+                </p>
+
+
+                <!-- QUICK EMERGENCY -->
+                <div class="quick-title">
+                    Quick Emergency
+                </div>
+
+
+                <div class="quick-grid">
+
+                    <button class="quick-btn" data-type="Medical Emergency" type="button">
+                        ❤️
+                        <span>Medical</span>
+                    </button>
+
+                    <button class="quick-btn" data-type="Accident" type="button">
+                        🚗
+                        <span>Accident</span>
+                    </button>
+
+                    <button class="quick-btn" data-type="Fire Emergency" type="button">
+                        🔥
+                        <span>Fire</span>
+                    </button>
+
+                    <button class="quick-btn" data-type="Police Emergency" type="button">
+                        👮
+                        <span>Police</span>
+                    </button>
+
+                    <button class="quick-btn" data-type="Breathing Problem" type="button">
+                        🫁
+                        <span>Breathing</span>
+                    </button>
+
+                    <button class="quick-btn" data-type="Injury / Bleeding" type="button">
+                        🩸
+                        <span>Injury</span>
+                    </button>
+
+                </div>
+
+
+                <!-- LOCATION -->
+                <div class="location-box">
+
+                    <span>
+                        📍
+                    </span>
+
+                    <div>
+
+                        <strong>
+                            Your location
+                        </strong>
+
+                        <p id="locationText">
+                            Location not detected
+                        </p>
+
+                    </div>
+
+                    <button id="locationButton" type="button">
+                        Detect
+                    </button>
+
+                </div>
+
+
+                <!-- MANUAL OPTION -->
+                <button id="manualButton" class="manual-button" type="button">
+                    ✏️ Describe manually
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- SERVICES -->
+        <section id="services" class="services-section">
+
+            <div class="section-title">
+
+                <span>
+                    EMERGENCY SERVICES
+                </span>
+
+                <h2>
+                    Get the right help quickly
+                </h2>
+
+                <p>
+                    Access nearby emergency services based on your situation.
+                </p>
+
+            </div>
+
+
+            <div class="service-grid">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        🏥
+                    </div>
+
+                    <h3>
+                        Hospitals
+                    </h3>
+
+                    <p>
+                        Find nearby hospitals and emergency care.
+                    </p>
+
+                </div>
+
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        🚑
+                    </div>
+
+                    <h3>
+                        Ambulance
+                    </h3>
+
+                    <p>
+                        Request emergency medical transportation.
+                    </p>
+
+                </div>
+
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        👮
+                    </div>
+
+                    <h3>
+                        Police
+                    </h3>
+
+                    <p>
+                        Find nearby police and emergency assistance.
+                    </p>
+
+                </div>
+
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        🔥
+                    </div>
+
+                    <h3>
+                        Fire & Rescue
+                    </h3>
+
+                    <p>
+                        Get help for fire and rescue emergencies.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- HOW IT WORKS -->
+        <section id="how" class="how-section">
+
+            <div class="section-title">
+
+                <span>
+                    HOW IT WORKS
+                </span>
+
+                <h2>
+                    Emergency help in simple steps
+                </h2>
+
+            </div>
+
+
+            <div class="steps">
+
+                <div class="step">
+
+                    <div>
+                        01
+                    </div>
+
+                    <h3>
+                        SOS
+                    </h3>
+
+                    <p>
+                        Activate emergency assistance with one tap.
+                    </p>
+
+                </div>
+
+
+                <div class="step">
+
+                    <div>
+                        02
+                    </div>
+
+                    <h3>
+                        Understand
+                    </h3>
+
+                    <p>
+                        LifeShield identifies the emergency type.
+                    </p>
+
+                </div>
+
+
+                <div class="step">
+
+                    <div>
+                        03
+                    </div>
+
+                    <h3>
+                        Connect
+                    </h3>
+
+                    <p>
+                        Find nearby relevant emergency services.
+                    </p>
+
+                </div>
+
+
+                <div class="step">
+
+                    <div>
+                        04
+                    </div>
+
+                    <h3>
+                        Respond
+                    </h3>
+
+                    <p>
+                        Track the assistance request until completion.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================================
+         AUTH MODAL
+    ========================================= -->
+
+    <div id="authModal" class="auth-modal">
+
+        <div class="auth-box">
+
+            <!-- CLOSE BUTTON -->
+            <button id="closeAuth" class="auth-close" type="button">
+                ✕
+            </button>
+
+
+            <!-- AUTH HEADER -->
+            <div class="auth-header">
+
+                <div class="auth-icon">
+                    🛡️
+                </div>
+
+                <h2 id="authTitle">
+                    Login to LifeShield
+                </h2>
+
+                <p id="authSubtitle">
+                    Access emergency assistance securely
+                </p>
+
+            </div>
+
+
+            <!-- REGISTER FORM -->
+            <form id="registerForm" style="display:none;">
+
+                <div class="form-group">
+
+                    <label for="registerName">
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="registerName"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="registerEmail">
+                        Email
+                    </label>
+
+                    <input
+                        type="email"
+                        id="registerEmail"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="registerPhone">
+                        Phone
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="registerPhone"
+                        placeholder="Enter your phone number"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="registerPassword">
+                        Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="registerPassword"
+                        placeholder="Create password"
+                        required
+                    >
+
+                </div>
+
+
+                <button type="submit" class="auth-submit">
+                    Create Account
+                </button>
+
+
+                <p class="auth-switch">
+
+                    Already have an account?
+
+                    <button type="button" id="showLogin">
+                        Login
+                    </button>
+
+                </p>
+
+            </form>
+
+
+            <!-- LOGIN FORM -->
+            <form id="loginForm">
+
+                <div class="form-group">
+
+                    <label for="loginEmail">
+                        Email
+                    </label>
+
+                    <input
+                        type="email"
+                        id="loginEmail"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="loginPassword">
+                        Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="loginPassword"
+                        placeholder="Enter your password"
+                        required
+                    >
+
+                </div>
+
+
+                <button type="submit" class="auth-submit">
+                    Login
+                </button>
+
+
+                <p class="auth-switch">
+
+                    Don't have an account?
+
+                    <button type="button" id="showRegister">
+                        Create Account
+                    </button>
+
+                </p>
+
+            </form>
+
+
+            <!-- AUTH MESSAGE -->
+            <p id="authMessage" class="auth-message"></p>
+
+        </div>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
